@@ -1,0 +1,244 @@
+/* Professional Corporate Styles */
+
+body {
+  background: #f8f9fa;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #212529;
+}
+
+.navbar {
+  background: #ffffff !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid #e9ecef;
+}
+
+.navbar-brand {
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: #0056b3 !important;
+}
+
+.nav-link {
+  color: #495057 !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #0056b3 !important;
+}
+
+.card {
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease;
+  background: #ffffff;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.btn {
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary {
+  background: #0056b3;
+  border-color: #0056b3;
+}
+
+.btn-primary:hover {
+  background: #004494;
+  border-color: #004494;
+}
+
+.btn-success {
+  background: #28a745;
+  border-color: #28a745;
+}
+
+.btn-success:hover {
+  background: #218838;
+  border-color: #218838;
+}
+
+.btn-danger {
+  background: #dc3545;
+  border-color: #dc3545;
+}
+
+.btn-danger:hover {
+  background: #c82333;
+  border-color: #c82333;
+}
+
+.btn-secondary {
+  background: #6c757d;
+  border-color: #6c757d;
+}
+
+.table {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  background: #ffffff;
+}
+
+.table thead th {
+  background: #f8f9fa;
+  color: #495057;
+  border: 1px solid #dee2e6;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: normal;
+  padding: 0.75rem;
+}
+
+.table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.table tbody td {
+  border: 1px solid #dee2e6;
+  padding: 0.75rem;
+  vertical-align: middle;
+}
+
+.form-control {
+  border-radius: 6px;
+  border: 1px solid #ced4da;
+  padding: 0.5rem 0.75rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-control:focus {
+  border-color: #0056b3;
+  box-shadow: 0 0 0 0.2rem rgba(0, 86, 179, 0.25);
+}
+
+.form-label {
+  font-weight: 500;
+  color: #495057;
+  margin-bottom: 0.5rem;
+}
+
+.input-group-text {
+  background: #f8f9fa;
+  border: 1px solid #ced4da;
+  color: #6c757d;
+}
+
+.pagination .page-link {
+  border-radius: 4px;
+  border: 1px solid #dee2e6;
+  background: #ffffff;
+  color: #0056b3;
+  transition: all 0.2s ease;
+  margin: 0 1px;
+}
+
+.pagination .page-link:hover {
+  background: #0056b3;
+  color: #ffffff;
+  border-color: #0056b3;
+}
+
+.pagination .page-item.active .page-link {
+  background: #0056b3;
+  border-color: #0056b3;
+}
+
+.alert {
+  border-radius: 6px;
+  border: 1px solid transparent;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.alert-danger {
+  background: #f8d7da;
+  border-color: #f5c6cb;
+  color: #721c24;
+}
+
+.badge {
+  font-size: 0.75rem;
+  padding: 0.35em 0.65em;
+}
+
+/* Dashboard specific styles */
+.dashboard-card {
+  background: #ffffff;
+  border: 1px solid #dee2e6;
+}
+
+.search-container {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 1px solid #dee2e6;
+}
+
+/* Animation for loading */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Professional spacing */
+.container {
+  max-width: 1200px;
+}
+
+h2 {
+  color: #212529;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+}
+
+.display-4 {
+  font-size: 2.5rem;
+  font-weight: 300;
+}
+
+.display-6 {
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+/* Professional list styles */
+.list-group-item {
+  border: 1px solid #dee2e6;
+  background: #ffffff;
+  padding: 0.75rem 1rem;
+}
+
+/* Loading spinner */
+.spinner-border {
+  width: 2rem;
+  height: 2rem;
+}

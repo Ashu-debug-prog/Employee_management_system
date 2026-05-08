@@ -1,0 +1,348 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\queryhandlers\\getemployeebyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\queryhandlers\\getemployeebyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\queryhandlers\\getallemployeeshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\queryhandlers\\getallemployeeshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\interfaces\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\interfaces\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\commandhandlers\\deleteemployeehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\commandhandlers\\deleteemployeehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\commandhandlers\\updateemployeehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\commandhandlers\\updateemployeehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\commandhandlers\\addemployeehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\commandhandlers\\addemployeehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\commands\\addemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\commands\\addemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\commands\\deleteemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\commands\\deleteemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\ems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\ems.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\queries\\getallemployeesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\queries\\getallemployeesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\queries\\getemployeebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\queries\\getemployeebyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|e:\\ashish\\techplus\\employee_management_system\\ems\\ems\\commands\\updateemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EED4D20C-15A3-45C2-A4AD-0D5D9C3757FA}|EMS\\EMS.csproj|solutionrelative:ems\\commands\\updateemployeecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetEmployeeByIdHandler.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\QueryHandlers\\GetEmployeeByIdHandler.cs",
+              "RelativeDocumentMoniker": "EMS\\QueryHandlers\\GetEmployeeByIdHandler.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\QueryHandlers\\GetEmployeeByIdHandler.cs",
+              "RelativeToolTip": "EMS\\QueryHandlers\\GetEmployeeByIdHandler.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwBEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:10:01.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EMS\\Controllers\\EmployeeController.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EMS\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAwwDMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:57:46.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EMS\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "EMS\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwCcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:38:30.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "EMS\\Services\\EmployeeService.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "EMS\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwBMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:18:30.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Program.cs",
+              "RelativeDocumentMoniker": "EMS\\Program.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Program.cs",
+              "RelativeToolTip": "EMS\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwCoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T11:40:54.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetAllEmployeesHandler.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\QueryHandlers\\GetAllEmployeesHandler.cs",
+              "RelativeDocumentMoniker": "EMS\\QueryHandlers\\GetAllEmployeesHandler.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\QueryHandlers\\GetAllEmployeesHandler.cs",
+              "RelativeToolTip": "EMS\\QueryHandlers\\GetAllEmployeesHandler.cs",
+              "ViewState": "AgIAAAQAAAAANzMzMzMLwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:09:45.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Interfaces\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "EMS\\Interfaces\\IEmployeeService.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Interfaces\\IEmployeeService.cs",
+              "RelativeToolTip": "EMS\\Interfaces\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:17:34.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeleteEmployeeHandler.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\CommandHandlers\\DeleteEmployeeHandler.cs",
+              "RelativeDocumentMoniker": "EMS\\CommandHandlers\\DeleteEmployeeHandler.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\CommandHandlers\\DeleteEmployeeHandler.cs",
+              "RelativeToolTip": "EMS\\CommandHandlers\\DeleteEmployeeHandler.cs",
+              "ViewState": "AgIAAAgAAABAmpmZmRkuwAkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:47:42.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateEmployeeHandler.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\CommandHandlers\\UpdateEmployeeHandler.cs",
+              "RelativeDocumentMoniker": "EMS\\CommandHandlers\\UpdateEmployeeHandler.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\CommandHandlers\\UpdateEmployeeHandler.cs",
+              "RelativeToolTip": "EMS\\CommandHandlers\\UpdateEmployeeHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:47:54.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddEmployeeHandler.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\CommandHandlers\\AddEmployeeHandler.cs",
+              "RelativeDocumentMoniker": "EMS\\CommandHandlers\\AddEmployeeHandler.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\CommandHandlers\\AddEmployeeHandler.cs",
+              "RelativeToolTip": "EMS\\CommandHandlers\\AddEmployeeHandler.cs",
+              "ViewState": "AgIAAAgAAACgmpmZmdkpwBgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:48:07.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "EMS\\Interfaces\\IEmployeeRepository.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeToolTip": "EMS\\Interfaces\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:37:35.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EMS\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EMS\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:36:20.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddEmployeeCommand.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Commands\\AddEmployeeCommand.cs",
+              "RelativeDocumentMoniker": "EMS\\Commands\\AddEmployeeCommand.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Commands\\AddEmployeeCommand.cs",
+              "RelativeToolTip": "EMS\\Commands\\AddEmployeeCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:44:47.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EMS\\Models\\Employee.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Models\\Employee.cs",
+              "RelativeToolTip": "EMS\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:36:41.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DeleteEmployeeCommand.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Commands\\DeleteEmployeeCommand.cs",
+              "RelativeDocumentMoniker": "EMS\\Commands\\DeleteEmployeeCommand.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Commands\\DeleteEmployeeCommand.cs",
+              "RelativeToolTip": "EMS\\Commands\\DeleteEmployeeCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:45:14.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EMS.csproj",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\EMS.csproj",
+              "RelativeDocumentMoniker": "EMS\\EMS.csproj",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\EMS.csproj",
+              "RelativeToolTip": "EMS\\EMS.csproj",
+              "ViewState": "AgIAAAMAAAAANTMzMzMLwBcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T11:57:35.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetAllEmployeesQuery.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Queries\\GetAllEmployeesQuery.cs",
+              "RelativeDocumentMoniker": "EMS\\Queries\\GetAllEmployeesQuery.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Queries\\GetAllEmployeesQuery.cs",
+              "RelativeToolTip": "EMS\\Queries\\GetAllEmployeesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:07:28.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\appsettings.json",
+              "RelativeDocumentMoniker": "EMS\\appsettings.json",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\appsettings.json",
+              "RelativeToolTip": "EMS\\appsettings.json",
+              "ViewState": "AgIAAAEAAAAgmpmZmZkewAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-04T13:36:34.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetEmployeeByIdQuery.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Queries\\GetEmployeeByIdQuery.cs",
+              "RelativeDocumentMoniker": "EMS\\Queries\\GetEmployeeByIdQuery.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Queries\\GetEmployeeByIdQuery.cs",
+              "RelativeToolTip": "EMS\\Queries\\GetEmployeeByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T13:07:45.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UpdateEmployeeCommand.cs",
+              "DocumentMoniker": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Commands\\UpdateEmployeeCommand.cs",
+              "RelativeDocumentMoniker": "EMS\\Commands\\UpdateEmployeeCommand.cs",
+              "ToolTip": "E:\\ASHISH\\TECHPLUS\\Employee_Management_System\\EMS\\EMS\\Commands\\UpdateEmployeeCommand.cs",
+              "RelativeToolTip": "EMS\\Commands\\UpdateEmployeeCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T12:45:00.094Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
